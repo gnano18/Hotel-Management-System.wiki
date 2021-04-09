@@ -1,0 +1,1 @@
+Nuk bera asgje.
