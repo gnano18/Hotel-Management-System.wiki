@@ -2,3 +2,20 @@
 * In this week, the groups weren't decided yet.
 
 # Week 2
+* In this week, we divided the groups and then we started the work with the project.
+* The first thing that I did was to learn github.
+* We made our first meeting with the group and then we discussed and analyze about the possible topics for our project.
+
+# Week 3
+* In this week, we decided our roles for the project. I was chosen as the Client Representative and Analysis of the project.
+* We discussed some interesting topic, such as building a management system software for the tourism in Albania, but due to the big requirements that the topic has, we decided to create a Hotel Management System for a specific hotel, so I was engaged to make the contact with a real hotel business.
+* We discussed about the technologies that we are going to use for the project. First, we decided to do the back-end in Java and front-end in Javafx and CSS.
+
+# Week 4
+* For the technologies of the project, we made a discussion with our Professor. He suggested us to use the Web technologies for our project and then we decided to work with Web technologies, so the back-end is going to be worked with PHP and front-end with JavaScript, HTML and CSS and we can use some ready fronts, in order to develop them, but this will be decided later.
+* As we determine the technology that we are going to develop our project, we divided the technical roles of it and I was chosen to work for the front-end part, everything related to the front-end.
+* We started to discuss the requirements of the project and analysing them.
+
+# Week 5 
+* In this week, I did the contact with a real hotel business. The hotel that I contacted is in Dhërmi, Vlorë, Albania.
+* I started to make a simple sketch of the program.
