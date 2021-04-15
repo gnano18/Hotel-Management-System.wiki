@@ -1,20 +1,20 @@
 # Week 2
 * In this week we created a group in WhatsApp, created a GitHub repository and shared it among our team members.
-* 
+* We brainstormed different project ideas and discussed about different possible technologies to implement
 
 # Week 3
 * First of all, we decided the project topic, which is Hotel Management System.
 * We discussed on which technology to use and the roles were assigned for each member. 
 * Roles:
-1. Fridi Shehaj: Captain, Database Developer
-2. Kevin Cuedari: Editor, Database Developer
-3. Bjorn Rexhepi: Client Representative, Front End Designer
+1. Fridi Shehaj: Captain
+2. Kevin Cuedari: Editor
+3. Bjorn Rexhepi: Client Representative
 4. Elion Marku:Tester, Front End Designer
-5. Gled Muca: Researcher, Repo Master, Back End Developer
-6. Gersjan Nano: Analyzer,Optimist, Back End Developer
+5. Gled Muca: Researcher, Repo Master
+6. Gersjan Nano: Analyzer,Optimist
 
 # Week 4
-
-
-
+* After consultation with Professor Igli related to choosing the technology to implement, we decided to use PHP for back-end development and for front-end: HTML, CSS and JavaScript. For the design of the database we decided to use MySQL. 
 # Week 5
+* We started preparing the Requirements Specifications document and making sketches of how the app will look like.
+* Our client representative, Bjorn contacted with the client: a hotel in Dhermi.
