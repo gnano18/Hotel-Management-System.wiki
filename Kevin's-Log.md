@@ -8,7 +8,7 @@ Our group conducted the first meeting, in which we brainstormed project ideas an
 
 # Week 3
 ***
-First order of business we decided on the project topic, a Hotel Management System. Furthermore, everybody voiced their implementation strategies, i.e. technologies to be used, whether to design the Management System as flexible or specifically to solve an issue (flexible H.M.S. or specific H.M.S.), etc.
+First order of business was to decide on the project topic, which we eventually agreed to be Hotel Management System. Furthermore, everybody voiced their implementation strategies, i.e. technologies to be used, whether to design the Management System as flexible or specifically to solve an issue (flexible H.M.S. or specific H.M.S.), etc.
 Concerning this, I supported a specific H.M.S., with the back-end developed in Java and front-end in JavaFX. Lastly, roles were assigned to each member of the group, and I chose to become the Editor.
 
 # Week 4
