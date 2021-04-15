@@ -18,3 +18,4 @@
 # Week 5
 * We started preparing the Requirements Specifications document and making sketches of how the app will look like.
 * Our client representative, Bjorn contacted with the client: a hotel in Dhermi.
+* We had another shorter meeting to discuss and share ideas about the specifications and requirements.
