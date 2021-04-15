@@ -1,1 +1,2 @@
-Week 3
+WEEK 1
+The group was not assigned.
