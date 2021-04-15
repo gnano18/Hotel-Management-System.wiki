@@ -21,3 +21,4 @@ Also, Kevin and  I made a list of general features that our program will have an
 Bjorni based on this list made a conversation with the client.
 
 # Week 5
+After gaining information from the client, Kevin and I
