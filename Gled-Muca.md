@@ -8,8 +8,12 @@ I proposed to create an management system.
 We decided to finalize our topic in the next week.
 
 # Week 3
-In this week after discussing our ideas we decided to make a hotel management system.
+In this week after discussing our ideas we decided to make a hotel management system. 
+I proposed to make a web application.
+The technology I proposed was html css sass jquery for front-end and php or flask for back-end.
+I started to make some research about hotel requirements and check for similar applications.
 
 # Week 4
+In this week we decided the technology for the project. 
 
 # Week 5
