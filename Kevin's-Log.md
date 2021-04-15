@@ -1,19 +1,19 @@
-### Week 1
+# Week 1
 ***
 Groups were not assigned yet.
 
-### Week 2
+# Week 2
 ***
 Our group conducted the first meeting, in which we brainstormed project ideas and discussed possible implementation strategies - I advocated for constructing a Hotel Management System. After all presented their ideas, we agreed to vote on the project topic the following week. Member who had not previously used github had to get accustomed with the platform. 
 
-### Week 3
+# Week 3
 ***
 First order of business we decided on the project topic, a Hotel Management System. Furthermore, everybody voiced their implementation strategies, i.e. technologies to be used, whether to design the Management System as flexible or specifically to solve an issue (flexible H.M.S. or specific H.M.S.), etc.
 Concerning this, I supported a specific H.M.S., with the back-end developed in Java and front-end in JavaFX. Lastly, roles were assigned to each member of the group, and I chose to become the Editor.
 
-### Week 4
+# Week 4
 ***
 After consultation with Professor Igli with regards to our choice of technology, we decided to use PHP for back-end development, and JavaScript, HTML, CSS for the front-end. Having already selected the project topic, we divided the workload into three parts: Database, Backend Development, and Frontend. Principally, I am going to be responsible for the design of the DB. 
 
-### Week 5
+# Week 5
 This week, I started to brush up on my DB knowledge by reading the materials from the Database Management course, watching tutorials, and doing some practice.
