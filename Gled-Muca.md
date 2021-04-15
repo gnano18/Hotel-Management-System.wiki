@@ -15,5 +15,9 @@ I started to make some research about hotel requirements and check for similar a
 
 # Week 4
 In this week we decided the technology for the project. 
+We divided our roles and responsibilities. 
+I will contribute in the back-end part. 
+Also, I made a list of general features that our program will have and what we are capable to offer the client. 
+Bjorni based on this list made a conversation with the client.
 
 # Week 5
