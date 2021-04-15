@@ -1,12 +1,12 @@
+# Week 5
+* Started working with the Requirements and Specifications document.
+* Started studying PHP by watching YouTube tutorials.
 # Week 4
-* Started working with the requirements and specification of the project
+* Started revising database by going through last year`s slides and materials.
 
 # Week 3
 * We discussed about the technologies we would implement. 
-* I was chosen team leader and a specific role was assigned for each member.
-
-
-
+* I was chosen team leader and assigned a specific role for each team member.
 
 # Week 2
 
