@@ -4,7 +4,7 @@ Groups were not assigned yet.
 
 # Week 2
 ***
-Our group conducted the first meeting, in which we brainstormed project ideas and discussed possible implementation strategies - I advocated for constructing a Hotel Management System. After all presented their ideas, we agreed to vote on the project topic the following week. Member who had not previously used github had to get accustomed with the platform. 
+Our group conducted the first meeting, in which we brainstormed project ideas and discussed possible implementation strategies - I advocated for constructing a Hotel Management System. After all presented their ideas, we agreed to vote on the project topic the following week. Members who had not previously used github had to get accustomed with the platform. 
 
 # Week 3
 ***
