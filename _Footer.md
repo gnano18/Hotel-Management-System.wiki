@@ -3,7 +3,7 @@
 * We brainstormed different project ideas and discussed about different possible technologies to implement
 
 # Week 3
-* First of all, we decided the project topic, which is Hotel Management System.
+* Beforehand, we decided the project topic, which is Hotel Management System.
 * We discussed on which technology to use and the roles were assigned for each member. 
 * Roles:
 1. Fridi Shehaj: Captain
