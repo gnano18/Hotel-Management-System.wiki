@@ -12,7 +12,7 @@ The first team meeting was held in order to select everybody's role. We voted on
 
 * Ideas
 
-The idea I proposed had to do with a _bus management system_. I intended to make an Android application that sent requests to an API such as Here Maps or TomTom to get live traffic data. Afterwards use this data, and bus routes to simulate the time it would take for a specific bus to arrive at my current  location (GPS), just like facilities overseas that Albania lacks.
+The idea I proposed had to do with a _bus management system_. I intended to make an Android application that sent requests to an API such as Here Maps or TomTom to get live traffic data. Afterwards use this data, and bus routes to simulate the time it would take for a specific bus to arrive at my current  location (GPS), as a handy facility that Albania lacks.
 
 # Week 3
 ***
