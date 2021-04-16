@@ -35,7 +35,11 @@ Who better than a real client could guide us best into making a suitable project
 
 * Research
 
-Aiming to build a fluent User experience I begun watching many tutorials, mostly on JS libraries/frameworks I could implement. Up to now I have read some Node JS documentation and have seen enough tutorials to understand the fundamentals of Angular and Express JS. Now I have a solid idea on how to integrate them in the project although more research must be conducted.
+Aiming to build a fluent User experience I begun watching many tutorials, mostly on JS libraries/frameworks I could implement. Up to now I have read some **Node JS** documentation and have seen enough tutorials to understand the fundamentals of **Angular and Express JS**. Now I have a solid idea on how to integrate them in the project although more research must be conducted.
+
+* Sketch
+
+The first pen-and-paper sketches of the app design started.
 
 
 
