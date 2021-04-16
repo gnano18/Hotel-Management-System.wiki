@@ -26,7 +26,7 @@ The topic was selected to be '_Hotel Management System_' by a majority's vote. W
 
 * Technology selection
 
-At first, java was our main idea for the implementation. Yet, making it a desktop application would limit the scalability of the project, and using java to develop Web Apps would require much more research. Therefore we agreed on building a Web App with **HTML, CSS** for the front-end; **JavaScript **for the client-side enhancements and **PHP** as our backend on the server-side. Tying it all together to a **MySQL** database. I will be handling the front-end. 
+At first, java was our main idea for the implementation. Yet, making it a desktop application would limit the scalability of the project, and using java to develop Web Apps would require much more research. Therefore we agreed on building a Web App with **HTML, CSS** for the front-end; **JavaScript** for the client-side enhancements and **PHP** as our backend on the server-side. Tying it all together to a **MySQL** database. I will be handling the front-end. 
 
 # Week 5
 ***
