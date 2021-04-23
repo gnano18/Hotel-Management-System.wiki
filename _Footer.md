@@ -22,3 +22,4 @@
 
 # Week 6
 * We finished completing the first draft of Requirements Specifications document
+* Continued watching tutorials about backend implementation.
