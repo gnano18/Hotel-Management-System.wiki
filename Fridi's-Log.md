@@ -1,3 +1,6 @@
+# Week 6
+* We finished completing the first draft of Requirements Specifications document
+
 # Week 5
 * Started working with the Requirements and Specifications document.
 * Started studying PHP by watching YouTube tutorials.
