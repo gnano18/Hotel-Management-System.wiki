@@ -1,3 +1,7 @@
+# Week 6
+* In this week, I have worked and contributed with the group to complete the first draft of our requirements document.
+* I made some sketches of the system, which are some concept idea of designing the system. I have prepared the log in page, the page for the hotel manager etc.
+
 # Week 5 
 * In this week, I did the contact with a real hotel business. The hotel that I contacted is in Dhërmi, Vlorë, Albania.
 * I started to make a simple sketch of the program.
