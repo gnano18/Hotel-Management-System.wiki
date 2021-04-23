@@ -1,5 +1,6 @@
 # Week 6
 * We finished completing the first draft of Requirements Specifications document
+* Continued watching tutorials about frontend and backend implementation.
 
 # Week 5
 * Started working with the Requirements and Specifications document.
