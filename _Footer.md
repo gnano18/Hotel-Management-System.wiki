@@ -23,3 +23,10 @@
 # Week 6
 * We finished completing the first draft of Requirements Specifications document
 * Continued watching tutorials about backend implementation.
+
+# Week 7
+* Midterm Week
+
+# Week 8 
+* Continued drawing the sketches
+* Designed a possible ER diagram
