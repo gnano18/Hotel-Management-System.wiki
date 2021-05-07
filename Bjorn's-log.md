@@ -1,3 +1,10 @@
+# Week 8
+* In this week, we discussed about the ERD diagram, in order to start the implementation of the database.
+* I made the sketch of the client website, in order to have an idea of the client website and the main features to be included on it.
+
+# Week 7
+* This was the midterm week
+
 # Week 6
 * In this week, I have worked and contributed with the group to complete the first draft of our requirements document.
 * I made some sketches of the system, which are some concept idea of designing the system. I have prepared the log in page, the page for the hotel manager etc.
