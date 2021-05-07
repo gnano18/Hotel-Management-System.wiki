@@ -8,3 +8,9 @@ Our main goal was to agree on the project topic and based on it we would later c
 This week, we divided the workload and the responsibilities. I am in charge of Back End design. In the following days, I will review advanced tutorials about PHP.
 # Week 5
 This week, we analyzed our client's requirements and prepared an overview of our management system. 
+# Week 6
+We finished completing the first draft of Requirements Specifications document
+# Week 7
+Midterm
+# Week 8
+We got our hands on the ER Diagram and Relational Schema.
