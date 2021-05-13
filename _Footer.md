@@ -15,6 +15,7 @@
 
 # Week 4
 * After consultation with Professor Igli related to choosing the technology to implement, we decided to use PHP for back-end development and for front-end: HTML, CSS and JavaScript. For the design of the database we decided to use MySQL. 
+
 # Week 5
 * We started preparing the Requirements Specifications document and making sketches of how the app will look like.
 * Our client representative, Bjorn contacted with the client: a hotel in Dhermi.
@@ -30,3 +31,7 @@
 # Week 8 
 * Continued drawing the sketches
 * Designed a possible ER diagram
+# Week 9
+* Kevin and Fridi should complete the final draft of the ER diagram and start with other types of diagrams.
+* Elion and Bjorni start the front end implementation.
+* Gersjan and Gled should start implementing the login and admin interface.
