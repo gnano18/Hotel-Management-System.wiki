@@ -33,3 +33,6 @@ Midterm week.
 
 # Week 8
 This week  we discussed about ER Diagram and Relational Schema.
+
+# Week 9 
+This week me and Gersian started building mvc framework that we will use in project.
