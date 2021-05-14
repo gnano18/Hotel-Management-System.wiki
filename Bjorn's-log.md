@@ -1,3 +1,7 @@
+# Week 9
+* In this week, I started the implementation of Front End part, in order to create the idea of the management system.
+* We discussed and implemented also the Use Case Diagrams and start working with Active Diagrams.
+
 # Week 8
 * In this week, we discussed about the ERD diagram, in order to start the implementation of the database.
 * I made the sketch of the client website, in order to have an idea of the client website and the main features to be included on it.
