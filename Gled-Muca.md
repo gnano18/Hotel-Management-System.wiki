@@ -30,3 +30,6 @@ This week we finished completing the first draft of Requirements Specifications 
 
 # Week 7 
 Midterm week.
+
+# Week 8
+This week  we discussed about ER Diagram and Relational Schema.
