@@ -24,3 +24,9 @@ Bjorni based on this list made a conversation with the client.
 After gaining information from the client, Kevin and I analyzed the results with our research.
 I started to think for possible ways to develop the backend side.
 We will create a mvc framework.
+
+# Week 6
+This week we finished completing the first draft of Requirements Specifications document.
+
+# Week 7 
+Midterm week.
