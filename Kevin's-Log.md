@@ -17,3 +17,13 @@ After consultation with Professor Igli with regards to our choice of technology,
 
 # Week 5
 Along with Gled, we analyzed the findings from the previous week, collaborated with Bjorn by comparing our findings with the client's needs, and came up with a list of objectives. Furthermore, I started to brush up on my DB knowledge by reading the materials from the Database Management course, watching tutorials, and doing some practice.
+
+# Week 6 
+Personally, I continued studying Database concepts, such as the Relational model, Entity-Relationship model, Enhanced-Entity-Relationship model, DB design theory and  Normalization.
+As a group, we finished the Requirement Specification document.
+
+# Week 7
+Midterm week.
+
+# Week 8
+In cooperation with Fridi, I designed the first draft Entity-Relationship Diagram of our project, as well as the corresponding Relational Schema. We presented these schemas to the other members of the group, and discussed potential changes. Working with the Backend Group, composed of Gled and Gersjan, we came up with the second draft of the database, which so far seems to fulfill our needs. During week 9, Fridi and I will finalize our DB design.
