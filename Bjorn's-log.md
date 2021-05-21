@@ -1,3 +1,8 @@
+# Week 10
+* In this week, I completed the concept design of the front end part that is going to be used for the management system. This design is going to be implemented for each users of the system and each of them, base on the roles that they have, will have their specific features and functions in order to do their work.
+* Also we provided a log in interface in order to control also the functionality of the PHP function with the log in interface.
+* We also implemented the active and state diagrams. We implemented the active diagrams for adding the room types, the rooms and the active diagram for log in interface. We also provided the Admin state diagram.
+
 # Week 9
 * In this week, I started the implementation of Front End part, in order to create the idea of the management system.
 * We discussed and implemented also the Use Case Diagrams and start working with Active Diagrams.
