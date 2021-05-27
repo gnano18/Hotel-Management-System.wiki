@@ -23,13 +23,17 @@ Personally, I continued studying Database concepts, such as the Relational model
 As a group, we finished the Requirement Specification document.
 
 # Week 7
+***
 Midterm week.
 
 # Week 8
+***
 In cooperation with Fridi, I designed the first draft Entity-Relationship Diagram of our project, as well as the corresponding Relational Schema. We presented these schemas to the other members of the group, and discussed potential changes. Working with the Backend Group, composed of Gled and Gersjan, we came up with the second draft of the database, which so far seems to fulfill our needs. During week 9, Fridi and I will finalize our DB design.
 
 # Week 9
+***
 This week, Fridi and I worked on finalizing the initial ER diagram we drafted on week 8. This diagram was further improved upon using suggestions from Professor Igli and changed up a bit to better suit the product's requirements. Also, we worked closely with the Backend Team to ensure that we were on the same page, to discuss and eliminate any potential ambiguities in the design, as well as brainstorm the way they are going to interact with the DB to provide the required functionalitites.
 
 # Week 10
+***
 I started working on state and activity diagrams. Using the draw.io tool, I designed the activity diagrams pertaining to the Receptionist and Restaurant Manager.
