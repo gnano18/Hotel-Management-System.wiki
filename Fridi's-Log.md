@@ -1,3 +1,11 @@
+# Week 11
+* Finished the final draft of ERD 
+* Working with Activity, State and Data Flow Diagrams
+# Week 10
+* Finished the final draft of ERD 
+* Started working with Activity and State Diagrams
+# Week 9
+* Designed use case diagram
 # Week 8
 * Designed a possible ER diagram
 # Week 7
