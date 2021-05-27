@@ -3,13 +3,14 @@
 * Introduced the idea of React to my peers; learnt about component lifecycle and states.
 * Finished most of the Navigation using react-router.
 * Opened separate branches for the database and the codebase in GitHub where we will now track and upload all necessary files. 
-* Collaborated with Gledi attempting to unify the progress made by all of us into a single functional piece. Made research on binding react with php so as to build a solid product in both client and server side.
+* Collaborated with Gledi attempting to unify the progress made by all of us into a single functional piece. 
+* Made research on binding react with php so as to build a solid product in both client and server side.
 * Got introduced to Sessions and Cookies. Thinking of possible implementations..
 
 # Week 10
 * I went through React documentation and learnt about Component rendering(React-DOM); passing properties to the components; the complicated file structure of a react app. 
 * I Made use of previously gained knowledge in NodeJS and the command line to download packages (modules) and start a project on my localhost.
-* Collaborated with Bjorn to build a functional Login page in plain HTML and CSS. Later to be linked to the database through the backend, for authorization.
+* Collaborated with Bjorn to build a functional Login page in plain HTML and CSS. Later to be linked to the database through the backend, integrating authentication.
 
 # Week 9
 
