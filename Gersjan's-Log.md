@@ -9,8 +9,10 @@ This week, we divided the workload and the responsibilities. I am in charge of B
 # Week 5
 This week, we analyzed our client's requirements and prepared an overview of our management system. 
 # Week 6
-We finished completing the first draft of Requirements Specifications document
+We finished completing the first draft of the Requirements Specifications document
 # Week 7
 Midterm
 # Week 8
 We got our hands on the ER Diagram and Relational Schema.
+# Week 9
+I and Gled started working on the MVC model. We first began by building the model then trying to customize it by adding some simple pages in order to practice.
