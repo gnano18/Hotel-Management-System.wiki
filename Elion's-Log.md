@@ -1,32 +1,35 @@
-# Week1
-***
-* Getting familiar with Software Developing Phases
-* Opened GitHub account with Epoka email
+# Week 11 
 
+* Introduced the idea of React to my peers; learnt about component lifecycle and states.
+* Finished most of the Navigation using react-router.
+* Opened separate branches for the database and the codebase in GitHub where we will now track and upload all necessary files. 
+* Collaborated with Gledi attempting to unify the progress made by all of us into a single functional piece. Made research on binding react with php so as to build a solid product in both client and server side.
+* Got introduced to Sessions and Cookies. Thinking of possible implementations..
 
-# Week 2
-***
-* Groups where assigned.
+# Week 10
+* I went through React documentation and learnt about Component rendering(React-DOM); passing properties to the components; the complicated file structure of a react app. 
+* I Made use of previously gained knowledge in NodeJS and the command line to download packages (modules) and start a project on my localhost.
+* Collaborated with Bjorn to build a functional Login page in plain HTML and CSS. Later to be linked to the database through the backend, for authorization.
 
-The first team meeting was held in order to select everybody's role. We voted on a team leader and the first ideas where already on the table.
+# Week 9
 
-* Ideas
+By manually building the skeleton for the web pages I noticed how much of my code was getting long and repetitive. Hard to manage and follow. Research on possible solutions led me to **React**, a component based technology through which you create an object just like in HTML and embed it with JavaScript attributes. Components are reusable and easy to manage, about the same as in object oriented style.
 
-The idea I proposed had to do with a _bus management system_. I intended to make an Android application that sent requests to an API such as Here Maps or TomTom to get live traffic data. Afterwards use this data, and bus routes to simulate the time it would take for a specific bus to arrive at my current  location (GPS), as a handy facility that Albania lacks.
+* Set up and started developing in React JS 
 
-# Week 3
-***
-* Topic 
+# Week 8
 
-The topic was selected to be '_Hotel Management System_' by a majority's vote. What followed where various suggestions on the approach to be made when dealing with such a large system. Given how there are already many management systems for hotels, I insisted on a more flexible approach. One that would fit all styles of managing, staff and circumstances. Furthermore, we shared all our strengths and weaknesses, in order to better split the workload into convenient, manageable chunks.
+After many tutorials on best CSS practices and styling I came across **Tailwind for CSS**. Unlike Bootstrap it doesn't offer ready-to-use components that are only implemented but it offers many utility CSS classes that style and make responsive websites leaving One easy to understand codebase.
 
+ * I made a test project using both Tailwind and Bootstrap to get familiar with the technologies, documentation and possible usability in the final project
 
-# Week 4
-***
+# Week 7
 
-* Technology selection
+Progress was held back due to the midterm exams..
 
-At first, java was our main idea for the implementation. Yet, making it a desktop application would limit the scalability of the project, and using java to develop Web Apps would require much more research. Therefore we agreed on building a Web App with **HTML, CSS** for the front-end; **JavaScript** for the client-side enhancements and **PHP** as our backend on the server-side. Tying it all together to a **MySQL** database. I will be handling the front-end. 
+# Week 6 
+
+Finished final sketches of the layout files, now visible on GitHub.
 
 # Week 5
 ***
@@ -41,37 +44,35 @@ Aiming to build a fluent User experience I begun watching many tutorials, mostly
 
 The first pen-and-paper sketches of the app design started.
 
-# Week 6 
+# Week 4
+***
 
-Finished final sketches of the layout files, now visible on GitHub.
+* Technology selection
 
-# Week 7
+At first, java was our main idea for the implementation. Yet, making it a desktop application would limit the scalability of the project, and using java to develop Web Apps would require much more research. Therefore we agreed on building a Web App with **HTML, CSS** for the front-end; **JavaScript** for the client-side enhancements and **PHP** as our backend on the server-side. Tying it all together to a **MySQL** database. I will be handling the front-end. 
 
-Progress was held back due to the midterm exams..
+# Week 3
+***
+* Topic 
 
-# Week 8
+The topic was selected to be '_Hotel Management System_' by a majority's vote. What followed where various suggestions on the approach to be made when dealing with such a large system. Given how there are already many management systems for hotels, I insisted on a more flexible approach. One that would fit all styles of managing, staff and circumstances. Furthermore, we shared all our strengths and weaknesses, in order to better split the workload into convenient, manageable chunks.
 
-After many tutorials on best CSS practices and styling I came across **Tailwind for CSS**. Unlike Bootstrap it doesn't offer ready-to-use components that are only implemented but it offers many utility CSS classes that style and make responsive websites leaving One easy to understand codebase.
+# Week 2
+***
+* Groups where assigned.
 
- * I made a test project using both Tailwind and Bootstrap to get familiar with the technologies, documentation and possible usability in the final project
+The first team meeting was held in order to select everybody's role. We voted on a team leader and the first ideas where already on the table.
+
+* Ideas
+
+The idea I proposed had to do with a _bus management system_. I intended to make an Android application that sent requests to an API such as Here Maps or TomTom to get live traffic data. Afterwards use this data, and bus routes to simulate the time it would take for a specific bus to arrive at my current  location (GPS), as a handy facility that Albania lacks.
 
 
-# Week 9
+# Week1
+***
+* Getting familiar with Software Developing Phases
+* Opened GitHub account with Epoka email
 
-By manually building the skeleton for the web pages I noticed how much of my code was getting long and repetitive. Hard to manage and follow. Research on possible solutions led me to **React**, a component based technology through which you create an object just like in HTML and embed it with JavaScript attributes. Components are reusable and easy to manage, about the same as in object oriented style.
 
-* Set up and started developing in React JS 
 
-# Week 10
-* I went through React documentation and learnt about Component rendering(React-DOM); passing properties to the components; the complicated file structure of a react app. 
-* I Made use of previously gained knowledge in NodeJS and the command line to download packages (modules) and start a project on my localhost.
-* Collaborated with Bjorn to build a functional Login page in plain HTML and CSS. Later to be linked to the database through the backend, for authorization.
-
-# Week 11 
-
-* Introduced the idea of React to my peers; learnt about component lifecycle and states.
-* Finished most of the Navigation using react-router.
-* Opened separate branches for the database and the codebase in GitHub where we will now track and upload all necessary files. 
-* Collaborated with Gledi attempting to unify the progress made by all of us into a single functional piece. Made research on binding react with php so as to build a solid product in both client and server side.
-* Got introduced to Sessions and Cookies. Thinking of possible implementations..
 
