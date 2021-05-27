@@ -1,4 +1,5 @@
-
+# Week 8
+* Designed a possible ER diagram
 # Week 7
 * Midterms Week
 # Week 6
