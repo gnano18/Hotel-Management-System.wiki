@@ -32,8 +32,12 @@ In cooperation with Fridi, I designed the first draft Entity-Relationship Diagra
 
 # Week 9
 ***
-This week, Fridi and I worked on finalizing the initial ER diagram we drafted on week 8. This diagram was further improved upon using suggestions from Professor Igli and changed up a bit to better suit the product's requirements. Also, we worked closely with the Backend Team to ensure that we were on the same page, to discuss and eliminate any potential ambiguities in the design, as well as brainstorm the way they are going to interact with the DB to provide the required functionalitites.
+This week, Fridi and I worked on finalizing the initial ER diagram we drafted on week 8. This diagram was further improved upon using suggestions from Professor Igli and changed up a bit to better suit the product's requirements. Also, we worked closely with the Backend Team to ensure that we were on the same page, to discuss and eliminate any potential ambiguities in the design, as well as brainstorm the way they are going to interact with the DB to provide the required functionalities.
 
 # Week 10
 ***
 I started working on state and activity diagrams. Using the draw.io tool, I designed the activity diagrams pertaining to the Receptionist and Restaurant Manager.
+
+# Week 11
+***
+We finished up the ER diagram, as we had an internal discussion with the group and some suggestions were made. Started to work on state and flow diagrams.
