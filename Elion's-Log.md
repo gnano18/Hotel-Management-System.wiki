@@ -69,9 +69,9 @@ By manually building the skeleton for the web pages I noticed how much of my cod
 
 # Week 11 
 
-* Introduced the idea of React to my peers.
+* Introduced the idea of React to my peers; learnt about component lifecycle and states.
 * Finished most of the Navigation using react-router.
 * Opened separate branches for the database and the codebase in GitHub where we will now track and upload all necessary files. 
 * Collaborated with Gledi attempting to unify the progress made by all of us into a single functional piece. Made research on binding react with php so as to build a solid product in both client and server side.
-* Got introduced to Sessions and Cookies thinking of possible implementations.
+* Got introduced to Sessions and Cookies. Thinking of possible implementations..
 
