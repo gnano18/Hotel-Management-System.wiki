@@ -41,6 +41,37 @@ Aiming to build a fluent User experience I begun watching many tutorials, mostly
 
 The first pen-and-paper sketches of the app design started.
 
+# Week 6 
+
+Finished final sketches of the layout files, now visible on GitHub.
+
+# Week 7
+
+Progress was held back due to the midterm exams..
+
+# Week 8
+
+After many tutorials on best CSS practices and styling I came across **Tailwind for CSS**. Unlike Bootstrap it doesn't offer ready-to-use components that are only implemented but it offers many utility CSS classes that style and make responsive websites leaving One easy to understand codebase.
+
+ * I made a test project using both Tailwind and Bootstrap to get familiar with the technologies, documentation and possible usability in the final project
 
 
+# Week 9
+
+By manually building the skeleton for the web pages I noticed how much of my code was getting long and repetitive. Hard to manage and follow. Research on possible solutions led me to **React**, a component based technology through which you create an object just like in HTML and embed it with JavaScript attributes. Components are reusable and easy to manage, about the same as in object oriented style.
+
+* Set up and started developing in React JS 
+
+# Week 10
+* I went through React documentation and learnt about Component rendering(React-DOM); passing properties to the components; the complicated file structure of a react app. 
+* I Made use of previously gained knowledge in NodeJS and the command line to download packages (modules) and start a project on my localhost.
+* Collaborated with Bjorn to build a functional Login page in plain HTML and CSS. Later to be linked to the database through the backend, for authorization.
+
+# Week 11 
+
+* Introduced the idea of React to my peers.
+* Finished most of the Navigation using react-router.
+* Opened separate branches for the database and the codebase in GitHub where we will now track and upload all necessary files. 
+* Collaborated with Gledi attempting to unify the progress made by all of us into a single functional piece. Made research on binding react with php so as to build a solid product in both client and server side.
+* Got introduced to Sessions and Cookies thinking of possible implementations.
 
