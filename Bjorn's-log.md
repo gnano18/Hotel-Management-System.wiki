@@ -1,3 +1,8 @@
+# Week 11
+* In this week, I worked with the front page of the client part of the hotel. I haven't finished the work yet, because I need to implement also the feature of gallery and rooms of the hotel, including all the necessary components of each of them.
+* We discussed with the group also to use the React Technology to simplify our navigation in our Management System Software and this problem will solve us to continue developing the Hotel Management System Software.
+* I am also working on sketch in order to have the idea for the parts that I haven't implemented yet in the front end part.
+
 # Week 10
 * In this week, I completed the concept design of the front end part that is going to be used for the management system. This design is going to be implemented for each users of the system and each of them, base on the roles that they have, will have their specific features and functions in order to do their work.
 * Also we provided a log in interface in order to control also the functionality of the PHP function with the log in interface.
