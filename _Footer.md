@@ -35,3 +35,11 @@
 * Kevin and Fridi should complete the final draft of the ER diagram and start with other types of diagrams.
 * Elion and Bjorni start the front end implementation.
 * Gersjan and Gled should start implementing the login and admin interface.
+# Week 10
+* Kevin and Fridi are working with State and Activity Diagrams
+* Gersjan and Gled are working with MVC
+* Bjorn and Elion are working with front end.
+# Week 11
+* Kevin and Fridi are working with diagrams
+* Elion, Gled and Gersjan will continue working with backend.
+* Bjorn finished front end part that is going to be used for the management system
