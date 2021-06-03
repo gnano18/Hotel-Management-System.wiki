@@ -41,3 +41,7 @@ I started working on state and activity diagrams. Using the draw.io tool, I desi
 # Week 11
 ***
 We finished up the ER diagram, as we had an internal discussion with the group and some suggestions were made. Started to work on state and flow diagrams.
+
+# week 12
+
+Started working with sequence diagrams
