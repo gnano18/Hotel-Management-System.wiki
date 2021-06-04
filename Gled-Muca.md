@@ -36,3 +36,14 @@ This week  we discussed about ER Diagram and Relational Schema.
 
 # Week 9 
 This week me and Gersian started building mvc framework that we will use in project.
+
+# Week 10
+We provided a log in functionality of the PHP function with the log in interface.
+We also implemented the active and state diagrams. We implemented the active diagrams for adding the room types, the rooms and the active diagram for log in interface. We also provided the Admin state diagram.
+
+# Week 11
+During this week I have made the hotel manager functionality to register and update data of the users.
+Also I have suggested some improvements in current database, I discussed with Fridi. 
+
+# Week 12
+During this week I made inventory management functionality and made some changes to manage supplies table in database.
