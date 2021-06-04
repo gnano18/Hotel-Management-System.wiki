@@ -1,3 +1,8 @@
+# Week 12
+* In this week, I completed the front end part of the client part of the hotel. I used html, css and javascript to complete it.
+* With javascript, I did some function in order to apply the photos for the hotel gallery and also photos of the room page.
+* I worked also in the rooms page, by filling all of them with all the necessary information about the rooms in the hotel.
+
 # Week 11
 * In this week, I worked with the front page of the client part of the hotel. I haven't finished the work yet, because I need to implement also the feature of gallery and rooms of the hotel, including all the necessary components of each of them.
 * We discussed with the group also to use the React Technology to simplify our navigation in our Management System Software and this problem will solve us to continue developing the Hotel Management System Software.
