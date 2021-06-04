@@ -1,3 +1,10 @@
+# Week 12
+
+* Learnt Charts.JS in order to create a financial overview for the managers in a bar chart 
+* Worked in Styling the managers page; employee's info which is displayed in a table. 
+* Working on adding several CRUD functionalities and linking them to the front end
+
+
 # Week 11 
 
 * Introduced the idea of React to my peers; learnt about component lifecycle and states.
