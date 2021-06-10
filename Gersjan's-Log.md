@@ -11,6 +11,7 @@ I created the Room Type model and adapted its interface. Also, some small functi
 * I and Gled started working on the MVC model. We first began by building the model then trying to customize it by adding some simple pages in order to practice and master this model.
 # Week 8
 * We got our hands on the ER Diagram and Relational Schema.
+* I went through DBMS course materials to recall what we had previously learned.
 # Week 7
 * Midterm
 # Week 6
