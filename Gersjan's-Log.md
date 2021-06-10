@@ -8,17 +8,19 @@ I created the Room Type model and adapted its interface. Also, some small functi
 * We finished the login interface and functionality using PHP.
 * The active and state diagrams were implemented.
 # Week 9
-I and Gled started working on the MVC model. We first began by building the model then trying to customize it by adding some simple pages in order to practice and master this model.
+* I and Gled started working on the MVC model. We first began by building the model then trying to customize it by adding some simple pages in order to practice and master this model.
 # Week 8
-We got our hands on the ER Diagram and Relational Schema.
+* We got our hands on the ER Diagram and Relational Schema.
 # Week 7
-Midterm
+* Midterm
 # Week 6
-We finished completing the first draft of the Requirements Specifications document
+* We finished completing the first draft of the Requirements Specifications document
 # Week 5
-This week, we analyzed our client's requirements and prepared an overview of our management system. 
+* This week, we analyzed our client's requirements and prepared an overview of our management system. 
 # Week 4
-This week, we divided the workload and the responsibilities. I am in charge of Back End design. In the following days, I will review advanced tutorials about PHP.
+* This week, we divided the workload and the responsibilities.
+* I and Gled are in charge of Back-end design. 
+* In the following days, we will review advanced tutorials about PHP.
 # Week 3
 Our main goal was to agree on the project topic and based on it we would later choose the technologies to be used. After reviewing the topics list one more time, the Hotel management system was the best option among all of them. We decided to work with HTML, CSS, PHP.
 # Week 2
