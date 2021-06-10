@@ -5,7 +5,7 @@ This week I continued with the Room Type by adding more functionalities. The Pro
 # Week 11
 I created the Room Type model and adapted its interface. Also, some small functionalities were added.
 # Week 10
-The backend team completed the login part using PHP. The active and state diagrams were implemented.
+The back-end team completed the login part using PHP. The active and state diagrams were implemented.
 # Week 9
 I and Gled started working on the MVC model. We first began by building the model then trying to customize it by adding some simple pages in order to practice.
 # Week 8
