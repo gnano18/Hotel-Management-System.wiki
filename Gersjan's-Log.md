@@ -7,7 +7,7 @@ I created the Room Type model and adapted its interface. Also, some small functi
 # Week 10
 The back-end team completed the login part using PHP. The active and state diagrams were implemented.
 # Week 9
-I and Gled started working on the MVC model. We first began by building the model then trying to customize it by adding some simple pages in order to practice.
+I and Gled started working on the MVC model. We first began by building the model then trying to customize it by adding some simple pages in order to practice and master this model.
 # Week 8
 We got our hands on the ER Diagram and Relational Schema.
 # Week 7
