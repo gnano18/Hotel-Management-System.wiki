@@ -6,7 +6,8 @@
 * This week I continued with the Room Type by adding more functionalities.
 * The Product CRUD functions are finished.
 # Week 11
-I created the Room Type model and adapted its interface. Also, some small functionalities were added.
+* I created the Room Type model and adapted its interface.
+* Some small functionalities were added to it.
 # Week 10
 * We finished the login interface and functionality using PHP.
 * The active and state diagrams were implemented.
