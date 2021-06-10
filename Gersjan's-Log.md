@@ -34,4 +34,4 @@
 * The first meeting was held, where we discussed general ideas for the topic and programming languages.
 * Our first task was to learn Github.
 # Week 1
-*In the first week, groups weren't divided yet.
+* In the first week, groups weren't divided yet.
