@@ -1,5 +1,7 @@
 # Week 13
-This week, I proposed some changes to the Room table on DB. Later on, the CRUD function on the Room table was created. After discussing with the front-end team, we made some minor changes to the views.
+* This week, I proposed some changes to the Room table on DB.
+* The CRUD function on the Room table was created. 
+* After discussing with the front-end team, we made some minor changes to the views.
 # Week 12
 This week I continued with the Room Type by adding more functionalities. The Product CRUD functions are finished.
 # Week 11
@@ -8,7 +10,8 @@ I created the Room Type model and adapted its interface. Also, some small functi
 * We finished the login interface and functionality using PHP.
 * The active and state diagrams were implemented.
 # Week 9
-* I and Gled started working on the MVC model. We first began by building the model then trying to customize it by adding some simple pages in order to practice and master this model.
+* I and Gled started working on the MVC model.
+* We first began by building the model then trying to customize it by adding some simple pages in order to practice and master this model.
 # Week 8
 * We got our hands on the ER Diagram and Relational Schema.
 * I went through DBMS course materials to recall what we had previously learned.
