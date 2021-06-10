@@ -28,8 +28,10 @@
 * I and Gled are in charge of Back-end design. 
 * In the following days, we will review advanced tutorials about PHP.
 # Week 3
-Our main goal was to agree on the project topic and based on it we would later choose the technologies to be used. After reviewing the topics list one more time, the Hotel management system was the best option among all of them. We decided to work with HTML, CSS, PHP.
+* Our main goal was to agree on the project topic and based on it we would later choose the technologies to be used. After reviewing the topics list one more time, the Hotel management system was the best option among all of them.
+* We decided to work with HTML, CSS, PHP.
 # Week 2
-The first meeting was held, where we discussed general ideas for the topic and programming languages. Our first task was to learn Github.
+* The first meeting was held, where we discussed general ideas for the topic and programming languages.
+* Our first task was to learn Github.
 # Week 1
-In the first week, groups weren't divided yet.
+*In the first week, groups weren't divided yet.
