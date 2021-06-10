@@ -45,3 +45,7 @@ We finished up the ER diagram, as we had an internal discussion with the group a
 # week 12
 
 Started working with sequence diagrams
+
+# Week 13
+
+Finished state diagram of the Restaurant Manager and the Receptionist. Worked with the Requirements document, with a focus on Use Case scenarios.
