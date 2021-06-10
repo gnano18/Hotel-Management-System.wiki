@@ -1,3 +1,5 @@
+# Week 13
+This week, I proposed some changes to the Room table on DB. Later on, the CRUD function on the Room table was created. After discussing with the front-end team, we made some minor changes to the views.
 # Week 12
 This week I continued with the Room Type by adding more functionalities. The Product model was created.
 # Week 11
