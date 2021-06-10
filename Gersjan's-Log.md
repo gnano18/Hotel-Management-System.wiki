@@ -3,7 +3,8 @@
 * The CRUD function on the Room table was created. 
 * After discussing with the front-end team, we made some minor changes to the views.
 # Week 12
-This week I continued with the Room Type by adding more functionalities. The Product CRUD functions are finished.
+* This week I continued with the Room Type by adding more functionalities.
+* The Product CRUD functions are finished.
 # Week 11
 I created the Room Type model and adapted its interface. Also, some small functionalities were added.
 # Week 10
