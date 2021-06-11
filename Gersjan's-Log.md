@@ -12,11 +12,12 @@
 * We finished the login interface and functionality using PHP.
 * The active and state diagrams were implemented.
 # Week 9
-* I and Gled started working on the MVC model.
-* We first began by building the model then trying to customize it by adding some simple pages in order to practice and master this model.
+* I and Gled started working on the MVC model. We watched many tutorials to get a better understanding
+* We first began by building the model then trying to customize it by adding some simple pages in order to practice and master this model type.
 # Week 8
 * We got our hands on the ER Diagram and Relational Schema.
 * I went through DBMS course materials to recall what we had previously learned.
+* In cooperation with the Database team, we brainstormed ideas related to the main design of the DB. We came up with a draft that seems to satisfy our requirements for now.
 # Week 7
 * Midterm
 # Week 6
