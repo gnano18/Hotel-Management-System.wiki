@@ -1,3 +1,11 @@
+# Week 13
+* Kevi and Fridi and Bjorn will continue working on the 2nd draft of Requirements .
+* Kevi and Fridi will finishState, Deployment and Data Flow diagrams
+
+* Gled and Gersjan will continue working with the backend.
+
+* Bjorn and Elion must finish the front end part that is going to be used for the management system.
+
 # Week 11
 * Kevin and Fridi are working with diagrams
 * Elion, Gled and Gersjan will continue working with backend.
