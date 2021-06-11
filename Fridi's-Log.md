@@ -1,3 +1,6 @@
+# Week 13
+* Finished the second draft of the Requirements document.
+*Countinued with the design of other types of diagrams.
 # Week 11
 * Finished the final draft of ERD 
 * Working with Activity, State and Data Flow Diagrams
