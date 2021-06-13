@@ -1,6 +1,6 @@
 # Week 13
 * In this week, I started to implement the frontend page of the waiter and I completed it. I used not only html and css, but also javascript, jquery, ajax and bootstrap in order to complete the waiters page. The most important part was to create a table, which will take from the database all the necessary data about the bar & restaurant products, their name and prices and so on. I add checkboxes and designed them in order to have the possibility to select on the table for the products that are going to be ordered. I did a plus and minus button, including with an input field, in order to specify the quantity of the product that is going to be ordered and the waiter may right the number of the quantity, or specify it by clicking the plus and minus buttons. I also added two buttons, one dropdown button to specify the table of the client that ordered the food and another button which will add the order to the system.
-* I also worked on the requirements document in order to fulfill all the necessary details that should be included in the document.
+* I also worked on the requirements document in order to fulfill all the necessary details that should be included in the document and finished the second draft of the requirements document.
 * I will start working also for the diagrams in order to progress with the diagrams part.
 
 # Week 12
