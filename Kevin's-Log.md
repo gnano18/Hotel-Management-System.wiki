@@ -1,3 +1,6 @@
+# Week 14
+***
+Gave finishing touches to Requirements Document. Project presentation this week on 16/6/2021 in campus.
 # Week 13
 ***
 Finished the final draft of Sequence, State, Deployment and Data Flow diagrams. Worked with the Requirements document, with a focus on Use Case and Scenarios.
