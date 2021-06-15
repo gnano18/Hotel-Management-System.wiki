@@ -1,3 +1,8 @@
+# Week 14
+* In this week, I assisted Elion with the frontend part of the Management System, after I fulfilled all the implementation of the Waiters system frontend.
+* I worked on the requirement document, working with the scenarios and use cases, the functional and non functional requirements by fulfilling all the necessary requirement, contributed and work with the implementation part of the project and also analyzing and adding all the diagrams of the project in the document.
+* I discussed also with the team leader about the project planning that we had until the completion of the project.
+
 # Week 13
 * In this week, I started to implement the frontend page of the waiter and I completed it. I used not only html and css, but also javascript, jquery, ajax and bootstrap in order to complete the waiters page. The most important part was to create a table, which will take from the database all the necessary data about the bar & restaurant products, their name and prices and so on. I add checkboxes and designed them in order to have the possibility to select on the table for the products that are going to be ordered. I did a plus and minus button, including with an input field, in order to specify the quantity of the product that is going to be ordered and the waiter may right the number of the quantity, or specify it by clicking the plus and minus buttons. I also added two buttons, one dropdown button to specify the table of the client that ordered the food and another button which will add the order to the system.
 * I also worked on the requirements document in order to fulfill all the necessary details that should be included in the document and finished the second draft of the requirements document.
