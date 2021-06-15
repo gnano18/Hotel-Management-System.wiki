@@ -1,3 +1,8 @@
+# Week 14
+* This was the final week.
+* I  finished all my tasks.
+* I contributed to the final design of the Database and Frontend.
+* 
 # Week 13
 * This week, I proposed some changes to the Room table on DB.
 * The CRUD function on the Room table was created. 
