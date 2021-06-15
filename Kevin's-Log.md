@@ -48,4 +48,4 @@ Started working with sequence diagrams
 
 # Week 13
 
-Finished state diagram of the Restaurant Manager and the Receptionist. Worked with the Requirements document, with a focus on Use Case scenarios.
+Finished the final draft of Sequence, State, Deployment and Data Flow diagrams. Worked with the Requirements document, with a focus on Use Case and Scenarios.
