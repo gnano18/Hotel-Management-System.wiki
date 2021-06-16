@@ -1,3 +1,15 @@
+# Week 14
+
+* Made small finalized adjustments to font-styles; icons; positioning and overall looks
+* Performed a manual unit and integration test for each and every functionality.
+* Final code refactoring; optimizations; and some documentation where added to the codebase.
+
+# Week 13
+* Formed most of the skeleton for the Receptionist; restaurant views and dashboards for the hotel manager.
+* Set up a basic navigation bar to complete navigation requirements in agreement with the backend team.
+* Many more meetings where held in order to organize and split remaining tasks
+
+
 # Week 12
 
 * Learnt Charts.JS in order to create a financial overview for the managers in a bar chart 
